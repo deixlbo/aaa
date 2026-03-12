@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Barangay Santiago Resident Portal
 
 A comprehensive React-based Barangay Management System with a modern, responsive UI for managing residents, documents, programs, projects, officials, businesses, and community activities.
@@ -175,3 +176,6 @@ This project is part of the Barangay Santiago Management System.
 ## 🤝 Support
 
 For issues or feature requests, contact the Barangay IT Office.
+=======
+# santiagosaz
+>>>>>>> 7ea0790f3cfc176bbf760dfcc1058df6ff814009
